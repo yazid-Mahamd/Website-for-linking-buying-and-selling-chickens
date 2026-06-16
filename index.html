@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة دواجن</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌾 منصة ربط مزارع الفراخ</h1>
+
+  <div id="authSection">
+    <h2>تسجيل / دخول</h2>
+    <input type="text" id="username" placeholder="اسم المستخدم">
+    <select id="userType">
+      <option value="مزرعة">مزرعة</option>
+      <option value="مصنع">مصنع أعلاف</option>
+      <option value="دكتور">دكتور بيطري</option>
+      <option value="محل">محل دواجن</option>
+    </select>
+    <button onclick="login()">دخول</button>
+  </div>
+
+  <div id="dashboard" style="display: none;">
+    <h2>👤 ملفك الشخصي</h2>
+    <p id="userInfo"></p>
+    <button onclick="logout()">تسجيل خروج</button>
+
+    <h3>📸 إضافة منتج/خدمة</h3>
+    <input type="text" id="productTitle" placeholder="اسم المنتج">
+    <input type="text" id="productPrice" placeholder="السعر">
+    <input type="text" id="productPrice" placeholder="whatsapp web رقم">
+     <textarea id="productDetails" placeholder="تفاصيل المنتج/الخدمة"></textarea>
+    <input type="file" id="productImage" accept="image/*">
+    <button onclick="addProduct()">إضافة</button>
+
+    <h3>🛒 منتجاتك</h3>
+    <div id="myProducts"></div>
+
+    <h3>💬 تعليقات وتقييم</h3>
+    <input type="text" id="commentText" placeholder="اكتب تعليقك">
+    <select id="rating">
+      <option value="⭐">⭐</option>
+      <option value="⭐⭐">⭐⭐</option>
+      <option value="⭐⭐⭐">⭐⭐⭐</option>
+      <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+      <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+    </select>
+    <button onclick="addComment()">إرسال تعليق</button>
+    <div id="commentsSection"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
